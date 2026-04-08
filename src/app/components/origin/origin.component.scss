@@ -1,0 +1,69 @@
+.origin {
+  padding: 2rem 2rem 5rem;
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+.origin-card {
+  background: var(--navy);
+  border-radius: 24px;
+  padding: 3rem 2.5rem;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+
+  &::before {
+    content: '';
+    position: absolute;
+    width: 180px;
+    height: 218px;
+    background: rgba(245, 200, 66, 0.07);
+    border-radius: 50% 50% 50% 0;
+    transform: rotate(-45deg);
+    right: -36px;
+    bottom: -36px;
+  }
+}
+
+.origin-flag {
+  font-size: 2.5rem;
+  margin-bottom: 1.25rem;
+  display: block;
+}
+
+.origin-quote {
+  font-size: clamp(1rem, 2.5vw, 1.25rem);
+  font-weight: 600;
+  color: var(--white);
+  line-height: 1.65;
+  margin-bottom: 1.25rem;
+  position: relative;
+  z-index: 1;
+
+  strong {
+    color: var(--yellow);
+    font-weight: 900;
+  }
+}
+
+.origin-byline {
+  font-size: 0.8rem;
+  color: var(--white);
+  opacity: 0.4;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+// ===== RESPONSIVE =====
+@media (max-width: 560px) {
+  .origin-card {
+    padding: 2rem 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .origin {
+    padding: 1rem 1rem 3rem;
+  }
+}

@@ -1,0 +1,14 @@
+<section class="features" aria-labelledby="features-heading">
+  <span class="section-label" aria-label="Why DogsNavigator">Why DogsNavigator</span>
+  <h2 id="features-heading">Everything your walks were missing</h2>
+
+  <div class="features-grid" role="list">
+    @for (feature of features; track feature.title) {
+      <article class="feature-card" role="listitem">
+        <app-icon [name]="feature.icon" class="feature-icon" aria-hidden="true" />
+        <h3>{{ feature.title }}</h3>
+        <p>{{ feature.description }}</p>
+      </article>
+    }
+  </div>
+</section>

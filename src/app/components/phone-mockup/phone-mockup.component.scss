@@ -1,0 +1,321 @@
+// ===== PHONE WRAPPER =====
+.phone {
+  position: relative;
+  transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  &--left {
+    transform: rotate(-5deg) translateY(16px) translateX(12px);
+    z-index: 1;
+
+    &:hover {
+      transform: rotate(-5deg) translateY(0) translateX(12px) scale(1.03);
+    }
+  }
+
+  &--right {
+    transform: rotate(5deg) translateY(16px) translateX(-12px);
+    z-index: 1;
+
+    &:hover {
+      transform: rotate(5deg) translateY(0) translateX(-12px) scale(1.03);
+    }
+  }
+}
+
+// ===== PHONE FRAME =====
+.phone-frame {
+  width: 188px;
+  background: var(--white);
+  border-radius: 36px;
+  border: 3.5px solid var(--navy);
+  overflow: hidden;
+  box-shadow:
+    6px 18px 48px rgba(28, 49, 102, 0.22),
+    0 2px 8px rgba(28, 49, 102, 0.1);
+  position: relative;
+
+  // iPhone — Dynamic Island
+  &--iphone::before {
+    content: '';
+    position: absolute;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 76px;
+    height: 22px;
+    background: var(--navy);
+    border-radius: 20px;
+    z-index: 10;
+  }
+
+  // Android — Punch hole camera
+  &--android::before {
+    content: '';
+    position: absolute;
+    top: 13px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 10px;
+    height: 10px;
+    background: var(--navy);
+    border-radius: 50%;
+    z-index: 10;
+  }
+}
+
+// ===== APP SCREEN =====
+.app-screen {
+  display: flex;
+  flex-direction: column;
+}
+
+// ===== APP HEADER =====
+.app-header {
+  background: var(--yellow);
+  padding: 38px 12px 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.app-dog-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.app-dog-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--white);
+  border: 2.5px solid rgba(28, 49, 102, 0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  overflow: hidden;
+}
+
+.app-dog-label {
+  font-size: 9px;
+  color: var(--navy);
+  opacity: 0.65;
+  font-weight: 700;
+}
+
+.app-dog-name {
+  font-size: 12px;
+  font-weight: 900;
+  color: var(--navy);
+  line-height: 1;
+}
+
+.app-walk-btn {
+  background: var(--white);
+  border: none;
+  border-radius: 22px;
+  padding: 7px 10px;
+  font-size: 10px;
+  font-weight: 900;
+  color: var(--navy);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-family: 'Nunito', sans-serif;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+// ===== DOGS STRIP =====
+.app-dogs-strip {
+  background: var(--white);
+  padding: 8px 10px;
+  display: flex;
+  gap: 8px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.strip-dog {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  flex-shrink: 0;
+}
+
+.strip-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  border: 2.5px solid transparent;
+  position: relative;
+
+  &--walking {
+    border-color: var(--green);
+  }
+
+  &--friend {
+    border-color: var(--yellow-dark);
+  }
+
+  &--offline {
+    border-color: #e0e0e0;
+    opacity: 0.65;
+  }
+}
+
+.strip-badge {
+  position: absolute;
+  bottom: -3px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: white;
+  font-size: 5.5px;
+  font-weight: 900;
+  padding: 1px 4px;
+  border-radius: 6px;
+  white-space: nowrap;
+  font-family: 'Nunito', sans-serif;
+
+  &--green {
+    background: var(--green);
+  }
+
+  &--yellow {
+    background: var(--yellow-dark);
+  }
+}
+
+.strip-name {
+  font-size: 8px;
+  font-weight: 700;
+  color: var(--navy);
+}
+
+// ===== MAP =====
+.app-map {
+  flex: 1;
+  background: #ddecd0;
+  position: relative;
+  min-height: 195px;
+  overflow: hidden;
+}
+
+.map-road {
+  position: absolute;
+
+  &--h {
+    top: 43%;
+    left: 0;
+    right: 0;
+    height: 5px;
+    background: rgba(255, 255, 255, 0.7);
+  }
+
+  &--v {
+    left: 36%;
+    top: 0;
+    bottom: 0;
+    width: 5px;
+    background: rgba(255, 255, 255, 0.7);
+  }
+
+  &--d {
+    top: 62%;
+    right: 5%;
+    width: 80px;
+    height: 4px;
+    background: rgba(255, 255, 255, 0.55);
+    transform: rotate(-28deg);
+  }
+}
+
+.map-park {
+  position: absolute;
+  bottom: 16px;
+  right: 10px;
+  width: 46px;
+  height: 34px;
+  background: #a8d9a0;
+  border-radius: 8px;
+}
+
+.map-paw {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.map-paw-pin {
+  width: 26px;
+  height: 32px;
+  border-radius: 50% 50% 50% 0;
+  transform: rotate(-45deg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+
+  span {
+    transform: rotate(45deg);
+    font-size: 12px;
+    display: block;
+  }
+}
+
+.map-count {
+  font-size: 7.5px;
+  font-weight: 900;
+  background: var(--navy);
+  color: white;
+  border-radius: 6px;
+  padding: 1px 4px;
+  margin-top: 1px;
+  font-family: 'Nunito', sans-serif;
+}
+
+// ===== BOTTOM NAV =====
+.app-nav {
+  background: var(--white);
+  border-top: 1px solid #f0f0f0;
+  display: flex;
+  justify-content: space-around;
+  padding: 6px 0 10px;
+}
+
+.nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  font-size: 7.5px;
+  font-weight: 800;
+  color: var(--text-muted);
+  font-family: 'Nunito', sans-serif;
+
+  &--active {
+    color: var(--navy);
+  }
+}
+
+.nav-icon {
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+
+  &--hl {
+    background: var(--yellow);
+    border-radius: 7px;
+    width: 24px;
+    height: 24px;
+  }
+}

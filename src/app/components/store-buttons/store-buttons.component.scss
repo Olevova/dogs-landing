@@ -1,0 +1,60 @@
+.store-buttons {
+  display: flex;
+  gap: 14px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 3.5rem;
+  animation: fadeUp 0.7s 0.3s ease both;
+}
+
+.store-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  background: var(--navy);
+  color: var(--white);
+  text-decoration: none;
+  border-radius: 14px;
+  padding: 13px 22px;
+  transition: transform 0.2s, background 0.2s;
+  font-family: 'Nunito', sans-serif;
+  width: 190px;
+
+  .store-btn__icon {
+    width: 22px;
+    height: 22px;
+    filter: brightness(0) invert(1);
+  }
+
+  &:hover {
+    background: var(--navy-mid);
+    transform: translateY(-2px);
+  }
+}
+
+.store-btn__text {
+  text-align: left;
+}
+
+.store-btn__sub {
+  display: block;
+  font-size: 10px;
+  opacity: 0.6;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.store-btn__name {
+  display: block;
+  font-size: 15px;
+  font-weight: 800;
+}
+
+// ===== RESPONSIVE =====
+@media (max-width: 560px) {
+  .store-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+}

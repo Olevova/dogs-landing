@@ -1,0 +1,74 @@
+<div class="phone" [ngClass]="rotationClass" aria-hidden="true">
+  <div class="phone-frame" [ngClass]="cameraClass">
+    <div class="app-screen">
+
+      <!-- App Header -->
+      <header class="app-header">
+        <div class="app-dog-info">
+          <div class="app-dog-avatar" role="img" [attr.aria-label]="data.dogName">
+            {{ data.dogEmoji }}
+          </div>
+          <div>
+            <div class="app-dog-label">My dog</div>
+            <div class="app-dog-name">{{ data.dogName }}</div>
+          </div>
+        </div>
+        <button class="app-walk-btn" type="button">🐾 Go for a walk</button>
+      </header>
+
+      <!-- Dogs Strip -->
+      <div class="app-dogs-strip" role="list" aria-label="Nearby dogs">
+        @for (dog of data.dogs; track dog.name) {
+          <div class="strip-dog" role="listitem">
+            <div
+              class="strip-avatar"
+              [ngClass]="'strip-avatar--' + dog.status"
+              [ngStyle]="{ background: dog.bg }"
+            >
+              {{ dog.emoji }}
+              @if (dog.status === 'walking') {
+                <span class="strip-badge strip-badge--green">Walks</span>
+              }
+              @if (dog.status === 'friend') {
+                <span class="strip-badge strip-badge--yellow">Walk</span>
+              }
+            </div>
+            <span class="strip-name">{{ dog.name }}</span>
+          </div>
+        }
+      </div>
+
+      <!-- Map -->
+      <div class="app-map" role="img" aria-label="Map showing nearby dogs">
+        <div class="map-road map-road--h"></div>
+        <div class="map-road map-road--v"></div>
+        <div class="map-road map-road--d"></div>
+        <div class="map-park"></div>
+
+        @for (pin of data.pins; track pin.count) {
+          <div class="map-paw" [ngStyle]="getPinStyle(pin)">
+            <div class="map-paw-pin" [ngStyle]="{ background: pin.color }">
+              <span>🐾</span>
+            </div>
+            <div class="map-count" [ngStyle]="{ background: pin.color }">
+              {{ pin.count }}
+            </div>
+          </div>
+        }
+      </div>
+
+      <!-- Bottom Nav -->
+      <nav class="app-nav" aria-label="App navigation">
+        @for (item of data.navItems; track item.label; let i = $index) {
+          <div class="nav-item" [ngClass]="{ 'nav-item--active': i === data.activeNavIndex }">
+            <div class="nav-icon" [ngClass]="{ 'nav-icon--hl': i === data.activeNavIndex }">
+              {{ item.emoji }}
+            </div>
+            <span>{{ item.label }}</span>
+          </div>
+        }
+      </nav>
+
+    </div>
+  </div>
+</div>

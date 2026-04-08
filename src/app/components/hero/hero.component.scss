@@ -1,0 +1,68 @@
+.hero {
+  background: var(--yellow);
+  padding: 3rem 2rem 0;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+
+  &::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 60px;
+    background: var(--yellow-pale);
+    border-radius: 60px 60px 0 0;
+  }
+}
+
+.hero__logo {
+  display: inline-flex;
+  margin-bottom: 2.5rem;
+}
+
+.hero__heading {
+  font-size: clamp(1.9rem, 5vw, 3.2rem);
+  font-weight: 800;
+  color: var(--navy);
+  line-height: 1.15;
+  max-width: 620px;
+  margin: 0 auto 0.9rem;
+  animation: fadeUp 0.7s 0.1s ease both;
+}
+
+.hero__sub {
+  font-size: clamp(0.95rem, 2vw, 1.1rem);
+  font-weight: 600;
+  color: var(--navy);
+  opacity: 0.7;
+  max-width: 440px;
+  margin: 0 auto 2.5rem;
+  line-height: 1.65;
+  animation: fadeUp 0.7s 0.2s ease both;
+}
+
+.phones-wrapper {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  animation: fadeUp 0.8s 0.35s ease both;
+  position: relative;
+  z-index: 1;
+}
+
+// ===== RESPONSIVE =====
+@media (max-width: 560px) {
+  .phones-wrapper {
+    transform: scale(0.82);
+    transform-origin: bottom center;
+  }
+}
+
+@media (max-width: 360px) {
+  .phones-wrapper {
+    transform: scale(0.68);
+    transform-origin: bottom center;
+  }
+}

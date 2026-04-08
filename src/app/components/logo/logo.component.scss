@@ -1,0 +1,44 @@
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+
+  &--small {
+    gap: 10px;
+  }
+}
+
+.logo__text {
+  display: flex;
+  flex-direction: column;
+}
+
+.logo__dogs {
+  display: block;
+  font-size: 26px;
+  font-weight: 900;
+  color: var(--navy);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  line-height: 1;
+}
+
+.logo__navigator {
+  display: block;
+  font-size: 20px;
+  font-weight: 400;
+  color: var(--navy);
+  letter-spacing: 0.01em;
+  line-height: 1.2;
+}
+
+.logo__brand {
+  font-size: 15px;
+  font-weight: 900;
+  color: var(--navy);
+  letter-spacing: 0.04em;
+}
+
+.logo__brand-thin {
+  font-weight: 400;
+}

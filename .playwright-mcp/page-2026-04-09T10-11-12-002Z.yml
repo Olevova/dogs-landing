@@ -1,0 +1,167 @@
+- generic [ref=e3]:
+  - region "Walk & meet dog owners in your neighborhood" [ref=e5]:
+    - generic "DogsNavigator logo" [ref=e7]:
+      - img [ref=e8]
+      - generic [ref=e9]:
+        - generic [ref=e10]: DOGS
+        - generic [ref=e11]: navigator
+    - heading "Walk & meet dog owners in your neighborhood" [level=1] [ref=e12]:
+      - text: Walk & meet dog owners
+      - text: in your neighborhood
+    - paragraph [ref=e13]: DogsNavigator is the walk-and-meet app for dog owners. Find nearby pups, plan walks together, and build your local pack.
+    - group "Download DogsNavigator" [ref=e15]:
+      - link "Get DogsNavigator on Google Play" [ref=e16] [cursor=pointer]:
+        - /url: https://play.google.com/store
+        - img [ref=e18]
+        - generic [ref=e19]:
+          - generic [ref=e20]: Get it on
+          - generic [ref=e21]: Google Play
+      - link "Download DogsNavigator on the App Store" [ref=e22] [cursor=pointer]:
+        - /url: https://apps.apple.com
+        - img [ref=e24]
+        - generic [ref=e25]:
+          - generic [ref=e26]: Download on the
+          - generic [ref=e27]: App Store
+    - generic [ref=e28]:
+      - generic [ref=e32]:
+        - generic [ref=e33]:
+          - generic [ref=e34]:
+            - img [ref=e35]: 🐕
+            - generic [ref=e36]:
+              - generic [ref=e37]: My dog
+              - generic [ref=e38]: Buddy
+          - button [ref=e39] [cursor=pointer]: 🐾 Go for a walk
+        - list [ref=e40]:
+          - listitem [ref=e41]:
+            - generic [ref=e42]:
+              - text: 🐩
+              - generic [ref=e43]: Walks
+            - generic [ref=e44]: Tiki
+          - listitem [ref=e45]:
+            - generic [ref=e46]:
+              - text: 🦮
+              - generic [ref=e47]: Walk
+            - generic [ref=e48]: Vaid
+          - listitem [ref=e49]:
+            - generic [ref=e50]: 🐶
+            - generic [ref=e51]: Merry
+          - listitem [ref=e52]:
+            - generic [ref=e53]: 🐾
+            - generic [ref=e54]: Leslie
+        - img [ref=e55]:
+          - generic [ref=e60]:
+            - generic [ref=e62]: 🐾
+            - generic [ref=e63]: "97"
+          - generic [ref=e64]:
+            - generic [ref=e66]: 🐾
+            - generic [ref=e67]: "114"
+          - generic [ref=e68]:
+            - generic [ref=e70]: 🐾
+            - generic [ref=e71]: "753"
+          - generic [ref=e72]:
+            - generic [ref=e74]: 🐾
+            - generic [ref=e75]: "1234"
+        - navigation [ref=e76]:
+          - generic [ref=e77]:
+            - generic [ref=e78]: 🏠
+            - generic [ref=e79]: Home
+          - generic [ref=e80]:
+            - generic [ref=e81]: 📍
+            - generic [ref=e82]: Map
+          - generic [ref=e83]:
+            - generic [ref=e84]: 🐾
+            - generic [ref=e85]: Search
+          - generic [ref=e86]:
+            - generic [ref=e87]: 🐶
+            - generic [ref=e88]: Profile
+      - generic [ref=e92]:
+        - generic [ref=e93]:
+          - generic [ref=e94]:
+            - img [ref=e95]: 🐕‍🦺
+            - generic [ref=e96]:
+              - generic [ref=e97]: My dog
+              - generic [ref=e98]: Alf
+          - button [ref=e99] [cursor=pointer]: 🐾 Go for a walk
+        - list [ref=e100]:
+          - listitem [ref=e101]:
+            - generic [ref=e102]:
+              - text: 🐕
+              - generic [ref=e103]: Walks
+            - generic [ref=e104]: Luna
+          - listitem [ref=e105]:
+            - generic [ref=e106]:
+              - text: 🐩
+              - generic [ref=e107]: Walk
+            - generic [ref=e108]: Max
+          - listitem [ref=e109]:
+            - generic [ref=e110]: 🦮
+            - generic [ref=e111]: Bear
+          - listitem [ref=e112]:
+            - generic [ref=e113]: 🐶
+            - generic [ref=e114]: Daisy
+        - img [ref=e115]:
+          - generic [ref=e120]:
+            - generic [ref=e122]: 🐾
+            - generic [ref=e123]: "431"
+          - generic [ref=e124]:
+            - generic [ref=e126]: 🐾
+            - generic [ref=e127]: "865"
+          - generic [ref=e128]:
+            - generic [ref=e130]: 🐾
+            - generic [ref=e131]: "11"
+          - generic [ref=e132]:
+            - generic [ref=e134]: 🐾
+            - generic [ref=e135]: "164"
+        - navigation [ref=e136]:
+          - generic [ref=e137]:
+            - generic [ref=e138]: 🏠
+            - generic [ref=e139]: Home
+          - generic [ref=e140]:
+            - generic [ref=e141]: 📍
+            - generic [ref=e142]: Map
+          - generic [ref=e143]:
+            - generic [ref=e144]: 🐾
+            - generic [ref=e145]: Search
+          - generic [ref=e146]:
+            - generic [ref=e147]: 🐕‍🦺
+            - generic [ref=e148]: Profile
+  - main [ref=e149]:
+    - region "Everything your walks were missing" [ref=e151]:
+      - generic "Why DogsNavigator" [ref=e152]
+      - heading "Everything your walks were missing" [level=2] [ref=e153]
+      - list [ref=e154]:
+        - listitem [ref=e155]:
+          - img [ref=e157]
+          - heading "Live dog map" [level=3] [ref=e158]
+          - paragraph [ref=e159]: See which dogs are out walking near you right now. Paw pin clusters show you where the pack is gathering.
+        - listitem [ref=e160]:
+          - img [ref=e162]
+          - heading "Go for a walk" [level=3] [ref=e163]
+          - paragraph [ref=e164]: One tap and you appear on the map. Nearby dog owners can see you're out and join the walk in real time.
+        - listitem [ref=e165]:
+          - img [ref=e167]
+          - heading "Meet & befriend" [level=3] [ref=e168]
+          - paragraph [ref=e169]: Add dogs you've met as friends. Build a pack of regulars and schedule walks together week after week.
+    - region "Made by Ukrainian dog lovers. Inspired by Ihor Bezeka and his beloved Corgi." [ref=e171]:
+      - generic [ref=e172]:
+        - img "Ukrainian flag" [ref=e173]: 🇺🇦
+        - paragraph [ref=e174]:
+          - text: Made by
+          - strong [ref=e175]: Ukrainian dog lovers
+          - text: .
+          - text: Inspired by Ihor Bezeka
+          - text: and his beloved
+          - strong [ref=e176]: Corgi
+          - text: .
+        - paragraph [ref=e177]: Built with love · DogsNavigator.com
+  - contentinfo [ref=e179]:
+    - generic [ref=e180]:
+      - generic "DogsNavigator logo" [ref=e182]:
+        - img [ref=e183]
+        - generic [ref=e184]: DOGS navigator
+      - navigation "Footer navigation" [ref=e185]:
+        - link "Terms of Service" [ref=e186] [cursor=pointer]:
+          - /url: /terms
+        - link "Privacy Policy" [ref=e187] [cursor=pointer]:
+          - /url: /privacypolicy
+      - generic [ref=e188]: © 2026 DogsNavigator

@@ -4,8 +4,8 @@
   "scripts": {
     "ng": "ng",
     "start": "ng serve",
-    "build": "npx ng build",
-    "build:ssr": "npx ng build --configuration=production",
+    "build": "ng build",
+    "build:ssr": "ng build --configuration=production",
     "serve:ssr": "node dist/dogsnavigator/server/server.mjs",
     "watch": "ng build --watch --configuration development",
     "test": "ng test"
